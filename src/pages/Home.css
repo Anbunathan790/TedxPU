@@ -1,0 +1,259 @@
+/* === Booking Section === */
+.full-page {
+    height: 100vh;
+    background-image: url('./../assets/PU1.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100vh;
+    width: 100%;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem;
+    text-align: center;
+    z-index: 1;
+}
+
+.booking-head {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+}
+
+.highlight-red {
+    color: red;
+}
+
+.booking-desc {
+    font-size: 1.2rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 700px;
+}
+
+.book-button {
+    background-color: red;
+    color: white;
+    padding: 14px 30px;
+    border: none;
+    border-radius: 25px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    z-index: 2;
+}
+
+.book-button:hover {
+    background-color: darkred;
+}
+
+/* === Modal === */
+.modal-overlay {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100vh;
+    background: rgba(0, 0, 0, 0.85);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+.modal-content {
+    background: black;
+    color: white;
+    border: 1px solid red;
+    border-radius: 10px;
+    padding: 30px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.5);
+    z-index: 100000;
+}
+
+.modal-content h2 {
+    margin-bottom: 10px;
+}
+
+.modal-content p {
+    margin-bottom: 20px;
+}
+
+.modal-content hr {
+    border-color: red;
+    margin-bottom: 20px;
+}
+
+.modal-content form {
+    display: flex;
+    flex-direction: column;
+}
+
+.modal-content input,
+.modal-content select {
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+    border: none;
+    font-size: 1rem;
+}
+
+.phone-input {
+    display: flex;
+    gap: 10px;
+}
+
+.modal-button {
+    padding: 12px;
+    background: #333;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+    cursor: pointer;
+}
+
+.modal-button:hover {
+    background-color: red;
+    color: white;
+}
+
+/* === Existing styles === */
+.date-sec {
+    display: flex;
+    flex-direction: column;
+    padding: 40px 20px 40px 20px;
+    height: 100vh;
+}
+
+.date-text {
+    flex-direction: column;
+    padding-top: 1.5vh;
+    padding-bottom: 1.5vh;
+}
+.datec-main {
+    height: 20vh;
+    flex-direction: column;
+    align-items: stretch;
+}
+
+.text {
+    color: red;
+    font-size: xx-large;
+}
+
+.text b {
+    color: white;
+}
+
+.Tabs{
+    height: 100vh;
+}
+
+.contact{
+    width: 95%;
+    padding-left: 2.5%;
+}
+
+/* === Landing Animation === */
+.landing-animation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+    animation: fadeOut 1s ease-in-out 4s forwards;
+}
+
+.landing-text {
+    font-size: 10rem;
+    color: red;
+    font-weight: bold;
+    text-shadow: 0 0 20px red;
+    animation: zoomFade 4s ease-in-out;
+}
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #e62b1e; /* red spinner */
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 1s linear infinite;
+  display: inline-block;
+  margin-left: 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+
+@keyframes zoomFade {
+    0% {
+        opacity: 0;
+        transform: scale(0.6);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.1);
+    }
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes fadeOut {
+    to {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+@media (max-width: 850px) {
+    .text {
+    color: red;
+    font-size: x-large;
+}
+}
+@media (max-width : 520px){
+    .Tabs{
+        height: 115vh;
+    }
+}
+
+@media (max-width: 470px) {
+    .text {
+    font-size: larger;
+}
+.landing-text{
+    font-size:40px}
+.date-sec{
+    height: 70vh;
+}
+.Tabs{
+    height: 100vh;
+}
+}
+
+@media (max-height:750px){
+    .contact{
+        padding-top: 30px;
+    }
+}
+
+@media(max-width:377px){
+    .Tabs{
+        height: 110vh;
+    }
+}

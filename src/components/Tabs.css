@@ -1,0 +1,106 @@
+.outer {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  width: 92%;
+  left: 4%;
+}
+
+.tabbox {
+  border: 3px solid rgb(239, 232, 232);
+  border-radius: 15px;
+  overflow: hidden;
+  background-color: rgb(26, 26, 26);
+}
+
+.tabcontainer {
+  display: flex;
+  align-items: center;
+  background-color: red;
+  padding: 10px;
+}
+
+.tab-heading {
+  flex: 1;
+  text-align: center;
+  font-size: 1.2rem;
+  color: white;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Default Black Buttons */
+.slider-btn {
+  flex-shrink: 0;
+  background-color: black;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 5px;
+  width: 40px;
+  height: 40px;
+  border-radius: 5px;
+}
+
+/* On Hover: White Background, Black Text */
+.slider-btn:hover {
+  background-color: white;
+  color: black;
+}
+
+.tabcontent {
+  font-family: "Tahoma";
+  font-size: larger;
+  padding: 15px;
+  color: azure;
+}
+
+.tabcontent p {
+  font-weight: normal;
+}
+
+.active-content {
+  display: block;
+}
+
+.wtedevent {
+  padding: 30px 0px 30px 0px;
+  text-align: left;
+  font-size: larger;
+}
+
+.wtedevent h1 {
+  color: rgb(221, 6, 6);
+  font-weight: normal;
+}
+
+/* Unbold Outside Paragraph */
+.no-bold {
+  font-size: small;
+  font-weight: normal;
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .tab-heading {
+    font-size: 1rem;
+  }
+  .slider-btn {
+    font-size: 1.2rem;
+    width: 35px;
+    height: 35px;
+  }
+  .no-bold{
+    font-size: small;
+  }
+}
+@media (max-height:655px){
+  .wtedevent{
+    padding-top: 20px;
+  }
+  .tabcontent{
+    font-size: medium;
+  }
+}
